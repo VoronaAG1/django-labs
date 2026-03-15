@@ -1,0 +1,29 @@
+body {
+    background: #1abc9c;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #ffffff;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+table, th, td {
+    border: 1px solid white;
+    padding: 8px;
+    text-align: left;
+}
+
+h1, h2, h3, h4 {
+    font-family: Georgia, serif;
+}
+
+h4 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+ul, ol {
+    margin-top: 0;
+}

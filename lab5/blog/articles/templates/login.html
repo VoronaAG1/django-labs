@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Вход</title>
+    <link rel="stylesheet" href="{{ STATIC_URL }}css/article.css">
+</head>
+<body class="login">
+    <div class="header">
+        <img src="{{ STATIC_URL }}img/dpb-logo.png" />
+        <div style="text-align: right; margin-bottom: 20px;">
+            <a href="/" style="color: white;">← На главную</a>
+        </div>
+    </div>
+    <div class="content">
+        <h1>Вход</h1>
+        <form method="POST">
+            {% csrf_token %}
+            <input type="text" name="username" placeholder="Имя пользователя">
+            <input type="password" name="password" placeholder="Пароль">
+            <input type="submit" value="Войти">
+        </form>
+        {{ form.errors }}
+        <p>Нет аккаунта? <a href="/register/">Зарегистрируйтесь</a></p>
+    </div>
+</body>
+</html>
